@@ -4,7 +4,7 @@
 
 ## 主要工作任务
 
-本小组的主要工作内容是将 Hugging Face 的课程 ([基于 Hugging Face 生态的 NLP 课程](https://huggingface.co/course/en/chapter0/1) 、[深度强化学习课程](https://huggingface.co/deep-rl-course/unit0/introduction))、[博客文章](https://huggingface.co/blog)、[NLP 课程视频内容](https://github.com/huggingface/course/issues/390) 等进行本地化，以志愿者的形式在业余时间里对这些内容进行中文本地化贡献。
+本小组的主要工作内容是将 Hugging Face 的课程：[基于 Hugging Face 生态的 NLP 课程](https://huggingface.co/course/en/chapter0/1)、[深度强化学习课程](https://huggingface.co/deep-rl-course/unit0/introduction)、[博客文章](https://huggingface.co/blog)、[NLP 课程视频内容](https://github.com/huggingface/course/issues/390) 等进行本地化，以志愿者的形式在业余时间里对这些内容进行中文本地化贡献。
 
 ## 预期收获
 
