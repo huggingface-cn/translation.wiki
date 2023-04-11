@@ -16,4 +16,4 @@ Hugging Face 的目标是与开源社区共同推动人工智能的大众化。
 
 ## 下一步
 
-详细阅读我们的“内容本地化质量要求”
+详细阅读我们的「[内容本地化质量要求](https://github.com/huggingface-cn/translation/wiki/%E5%86%85%E5%AE%B9%E8%B4%A8%E9%87%8F%E8%A6%81%E6%B1%82)」。
