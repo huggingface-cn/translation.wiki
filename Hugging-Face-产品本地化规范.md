@@ -4,6 +4,6 @@
 
 ### Hugging Face
 
-原文输出为 Hugging Face
+原文输出为 `Hugging Face`
 
 不加空格，或者大小写错用均为错误用法，如：HuggingFace、huggingface、Huggingface 等
